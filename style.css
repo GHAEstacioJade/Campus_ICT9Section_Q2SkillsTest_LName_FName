@@ -1,0 +1,25 @@
+body {
+    background: url("https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/51bf9a1b-c4fc-42b1-abe6-945af52780da/OBMC+MONTESSORI+AN+1+-+AY+2026+FA.jpg") center / cover fixed;
+}
+
+.navbar img {
+    height: 70px !important;
+    width: auto !important;
+}
+
+h1 {
+    color: white;
+}
+
+p {
+    color: white;
+}
+
+h2 {
+    color: #27a7bd;
+    font-size: 24px;
+}
+
+form.bg-light {
+    background-color: rgba(255, 255, 255, 0.5) !important;
+}
